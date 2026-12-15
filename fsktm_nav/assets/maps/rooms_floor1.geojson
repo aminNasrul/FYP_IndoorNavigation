@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "rooms_floor1",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-07,
+"features": [
+{"type":"Feature","properties":{"fid":1,"room_name":"Toilet","category":"Washroom","floor":1},"geometry":{"type":"Polygon","coordinates":[[[101.7100003,2.9998599],[101.7100724,2.9998564],[101.7100708,2.9997973],[101.709998,2.9998005],[101.7100003,2.9998599]]]}},
+{"type":"Feature","properties":{"fid":2,"room_name":"Perdana Laboratory","category":"Lab","floor":1},"geometry":{"type":"Polygon","coordinates":[[[101.709998,2.9998005],[101.7099928,2.9996687],[101.7100662,2.9996657],[101.7100708,2.9997973],[101.709998,2.9998005]]]}},
+{"type":"Feature","properties":{"fid":3,"room_name":"Software Engineering Laboratory","category":"Lab","floor":1},"geometry":{"type":"Polygon","coordinates":[[[101.7100819,2.999798],[101.7101553,2.9997955],[101.7101501,2.9996634],[101.710077,2.9996659],[101.7100819,2.999798]]]}},
+{"type":"Feature","properties":{"fid":4,"room_name":"Database Laboratory","category":"Lab","floor":1},"geometry":{"type":"Polygon","coordinates":[[[101.7100751,2.9996139],[101.7101483,2.9996111],[101.7101433,2.9994728],[101.7100697,2.9994744],[101.7100751,2.9996139]]]}},
+{"type":"Feature","properties":{"fid":5,"room_name":"Software System Laboratory","category":"Lab","floor":1},"geometry":{"type":"Polygon","coordinates":[[[101.70999,2.9996166],[101.7100637,2.9996144],[101.7100595,2.9995035],[101.7099874,2.999506],[101.70999,2.9996166]]]}},
+{"type":"Feature","properties":{"fid":6,"room_name":"Power Room","category":"Utilities","floor":1},"geometry":{"type":"Polygon","coordinates":[[[101.7101335,2.9998256],[101.7101561,2.999825],[101.7101553,2.9997955],[101.7101329,2.9997962],[101.7101335,2.9998256]]]}}
+]
+}
